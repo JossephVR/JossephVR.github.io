@@ -20,17 +20,12 @@ module.exports = {
             '0%,100%': { transform: 'translate(0,0) scale(1)' },
             '50%': { transform: 'translate(40px,-30px) scale(1.08)' }
           },
-          marquee: {
-            '0%': { transform: 'translateX(0)' },
-            '100%': { transform: 'translateX(-50%)' }
-          },
           blink: { '0%,100%': { opacity: 1 }, '50%': { opacity: 0 } },
           ping2: { '75%,100%': { transform: 'scale(2.2)', opacity: 0 } }
         },
         animation: {
           drift: 'drift 14s ease-in-out infinite',
           'drift-slow': 'drift 20s ease-in-out infinite reverse',
-          marquee: 'marquee 35s linear infinite',
           blink: 'blink 1s step-end infinite',
           ping2: 'ping2 1.8s cubic-bezier(0,0,.2,1) infinite'
         }

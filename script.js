@@ -65,13 +65,6 @@ function type() {
 }
 type()
 
-// Tech marquee (content duplicated for a seamless loop)
-const techs = ['React', 'Angular', 'TypeScript', 'Tailwind', 'Node.js', 'Express', 'FastAPI', 'Spring Boot',
-               'PostgreSQL', 'Firestore', 'Docker', 'Kubernetes', 'AWS S3', 'Java', 'Python', 'Git']
-const marquee = document.getElementById('marquee')
-marquee.innerHTML = [...techs, ...techs]
-  .map(t => `<span class="flex items-center gap-12">${t}<span class="text-sage">/</span></span>`)
-  .join('')
 
 // Carousels (skills, experience and projects share this code)
 document.querySelectorAll('[data-carousel]').forEach(carousel => {
