@@ -28,6 +28,40 @@ const spy = new IntersectionObserver(entries => {
 }, { rootMargin: '-40% 0px -55% 0px' })
 document.querySelectorAll('section[id]').forEach(s => spy.observe(s))
 
+// "Projects" link: scroll so the carousel dots are always visible
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  const id = a.getAttribute('href').slice(1)
+  const section = document.getElementById(id)
+  if (!section || section.tagName !== 'SECTION') return
+
+  a.addEventListener('click', e => {
+    e.preventDefault()
+    const NAV_OFFSET = 96
+    let top = 0
+
+    if (id !== 'about') {
+      const box = section.firstElementChild // the max-w-6xl container
+      const boxTop = box.getBoundingClientRect().top + window.scrollY
+      const boxHeight = box.offsetHeight
+      const MIN_GAP = 88 // keeps the section clear of the navbar
+
+      // Centre it if there is room, but never closer than MIN_GAP to the top
+      const gap = Math.max((window.innerHeight - boxHeight) / 2, MIN_GAP)
+      top = boxTop - gap
+
+      // If that pushes the carousel dots off the bottom, scroll a bit further
+      const dots = box.querySelector('[data-dots]')
+      if (dots) {
+        const dotsBottom = dots.getBoundingClientRect().bottom + window.scrollY
+        top = Math.max(top, dotsBottom + 24 - window.innerHeight)
+      }
+    }
+
+    window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' })
+    history.pushState(null, '', `#${id}`)
+  })
+})
+
 // Scroll reveal (runs once per element)
 document.querySelectorAll('[data-reveal]').forEach((el, i) => {
   el.classList.add('opacity-0', 'translate-y-8', 'transition-all', 'duration-700', 'ease-out')
@@ -49,7 +83,7 @@ const reveal = new IntersectionObserver(entries => {
 document.querySelectorAll('[data-reveal]').forEach(el => reveal.observe(el))
 
 // Typing effect
-const roles = ['Software Developer', 'Full-Stack Engineer', 'REST API Builder', 'Cloud Enthusiast']
+const roles = ['Software Developer', 'Full-Stack Engineer', 'REST API Builder']
 const typed = document.getElementById('typed')
 let roleIdx = 0, charIdx = 0, deleting = false
 

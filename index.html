@@ -56,18 +56,13 @@
 
   <main class="relative z-10">
 
-    <!-- About -->
-    <section id="about" class="flex min-h-screen items-center px-6 pt-28 pb-16">
-      <div class="mx-auto flex w-full max-w-6xl flex-col-reverse items-center gap-14 lg:flex-row lg:justify-between">
+           <!-- About -->
+    <section id="about" class="flex min-h-[100svh] items-center px-6 pt-24 pb-10 sm:pt-28 sm:pb-16">
+      <div class="mx-auto grid w-full max-w-6xl justify-items-center gap-y-5 sm:gap-y-8 lg:grid-cols-[minmax(0,36rem)_auto] lg:justify-between lg:justify-items-stretch lg:gap-x-16 lg:gap-y-0">
 
-        <div class="max-w-xl text-center lg:text-left" data-reveal>
-          <div class="mb-6 inline-flex items-center gap-2.5 rounded-full border border-sage/30 bg-sage/10 px-3.5 py-1.5 font-mono text-xs text-sage-light">
-            <span class="relative flex h-2 w-2">
-              <span class="absolute inline-flex h-full w-full rounded-full bg-sage-light animate-ping2"></span>
-              <span class="relative inline-flex h-2 w-2 rounded-full bg-sage-light"></span>
-            </span>
-            Open to new opportunities
-          </div>
+        <!-- Intro: badge, name, role -->
+        <div class="max-w-xl text-center lg:col-start-1 lg:row-start-1 lg:self-end lg:text-left" data-reveal>
+          
 
           <p class="mb-3 font-mono text-sm text-sage-light">// hello world</p>
           <h1 class="text-5xl font-extrabold leading-[1.05] tracking-tight text-ink sm:text-6xl lg:text-7xl">
@@ -75,15 +70,26 @@
             <span class="bg-gradient-to-r from-sage-light via-sage to-emerald-300 bg-clip-text text-transparent">Valverde</span>
           </h1>
 
-          <div class="mt-5 h-8 font-mono text-lg text-ink sm:text-xl">
+          <div class="mt-3 h-8 font-mono text-lg text-ink sm:mt-5 sm:text-xl">
             <span id="typed"></span><span class="ml-0.5 inline-block w-[2px] bg-sage-light align-middle animate-blink">&nbsp;</span>
           </div>
+        </div>
 
-          <p class="mx-auto mt-5 max-w-lg text-[15px] leading-relaxed lg:mx-0">
+        <!-- Photo -->
+        <div class="relative shrink-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center" data-reveal>
+          <div class="absolute -inset-4 rounded-full bg-gradient-to-tr from-sage/30 via-transparent to-emerald-300/20 blur-2xl"></div>
+          <div class="relative h-32 w-32 overflow-hidden rounded-full border-2 border-line ring-4 ring-sage/10 sm:h-72 sm:w-72 lg:h-[300px] lg:w-[300px] xl:h-[340px] xl:w-[340px]">
+            <img src="./assets/images/profile.png" alt="Josseph Valverde" class="h-full w-full object-cover transition duration-700 hover:scale-105" />
+          </div>
+        </div>
+
+        <!-- Details: summary and buttons -->
+        <div class="max-w-xl text-center lg:col-start-1 lg:row-start-2 lg:self-start lg:text-left" data-reveal>
+          <p class="mx-auto max-w-lg text-sm leading-relaxed sm:text-[15px] lg:mx-0 lg:mt-5">
             Computer Engineering graduate from TEC. I design and build complete software systems, web apps, backend services, REST APIs, and cloud integrations.
           </p>
 
-          <div class="mt-9 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
+          <div class="mt-5 flex flex-wrap items-center justify-center gap-3 sm:mt-7 lg:mt-9 lg:justify-start">
             <a href="./assets/cv/CV_Josseph_Valverde_Robles.pdf" download
                class="group inline-flex items-center gap-2 rounded-xl bg-sage px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-sage/20 transition duration-300 hover:-translate-y-0.5 hover:bg-sage-light hover:text-bg hover:shadow-sage/40">
               <i data-lucide="download" class="h-4 w-4 transition group-hover:translate-y-0.5"></i> Download CV
@@ -95,12 +101,6 @@
           </div>
         </div>
 
-        <div class="relative shrink-0" data-reveal>
-          <div class="absolute -inset-4 rounded-full bg-gradient-to-tr from-sage/30 via-transparent to-emerald-300/20 blur-2xl"></div>
-          <div class="relative h-56 w-56 overflow-hidden rounded-full border-2 border-line ring-4 ring-sage/10 sm:h-72 sm:w-72 lg:h-[340px] lg:w-[340px]">
-            <img src="./assets/images/profile.png" alt="Josseph Valverde" class="h-full w-full object-cover transition duration-700 hover:scale-105" />
-          </div>
-        </div>
       </div>
     </section>
 
@@ -267,18 +267,18 @@
     </section>
 
     <!-- Projects -->
-    <section id="projects" class="px-6 py-24">
+    <section id="projects" class="px-6 py-16 md:py-24">
       <div class="mx-auto max-w-6xl">
         <div data-reveal>
           <p class="mb-2 font-mono text-xs tracking-widest text-sage">// what I've built</p>
-          <h2 class="mb-12 text-3xl font-bold text-ink sm:text-4xl">Projects</h2>
+          <h2 class="mb-6 text-3xl font-bold text-ink sm:mb-12 sm:text-4xl">Projects.</h2>
         </div>
 
         <div data-carousel data-add-contact data-reveal>
           <div data-track class="no-scrollbar flex snap-x snap-mandatory overflow-x-auto scroll-smooth">
 
             <article class="project-card">
-              <div class="group relative h-56 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
+              <div class="group relative h-44 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
                 <img src="./assets/images/projects/OnStream.webp" alt="OnStream project screenshot" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />                <div class="absolute inset-0 bg-gradient-to-t from-bg/40 to-transparent"></div>
               </div>
               <div class="flex flex-1 flex-col gap-3.5 overflow-y-auto p-6 md:basis-[30%]">
@@ -290,7 +290,7 @@
             </article>
 
             <article class="project-card">
-              <div class="group relative h-56 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
+              <div class="group relative h-44 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
                 <img src="./assets/images/projects/PureHarvest.webp" alt="PureHarvest project screenshot" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
                 <div class="absolute inset-0 bg-gradient-to-t from-bg/40 to-transparent"></div>
               </div>
@@ -303,7 +303,7 @@
             </article>
 
             <article class="project-card">
-              <div class="group relative h-56 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
+              <div class="group relative h-44 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
                 <img src="./assets/images/projects/Fullstack-user-manager.webp" alt="fullstack-user-manager project screenshot" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
                 <div class="absolute inset-0 bg-gradient-to-t from-bg/40 to-transparent"></div>
               </div>
@@ -316,7 +316,7 @@
             </article>
 
             <article class="project-card">
-              <div class="group relative h-56 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
+              <div class="group relative h-44 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
                 <img src="./assets/images/projects/Distributed-Chat-System.webp" alt="Distributed Chat System project screenshot" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
                 <div class="absolute inset-0 bg-gradient-to-t from-bg/40 to-transparent"></div>
               </div>
@@ -328,7 +328,7 @@
               </div>
             </article>
             <article class="project-card">
-              <div class="group relative h-56 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
+              <div class="group relative h-44 overflow-hidden bg-sage/5 md:h-full md:basis-[70%]">
                 <img src="./assets/images/projects/VideoTEC.webp" alt="VideoTEC project screenshot" loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
                 <div class="absolute inset-0 bg-gradient-to-t from-bg/40 to-transparent"></div>
               </div>
