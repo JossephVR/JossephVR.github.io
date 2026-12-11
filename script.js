@@ -1,5 +1,5 @@
 // Icons (Lucide)
-window.addEventListener('load', () => lucide.createIcons())
+lucide.createIcons()
 
 // Mobile menu
 const hamburger = document.getElementById('hamburger')
