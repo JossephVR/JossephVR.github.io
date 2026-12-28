@@ -17,6 +17,7 @@
 
   <!-- Ambient background -->
   <div class="pointer-events-none fixed inset-0 overflow-hidden">
+    <div class="bg-grid absolute inset-0"></div>
     <div class="absolute -top-40 -right-32 h-[560px] w-[560px] rounded-full bg-sage/10 blur-[120px] animate-drift"></div>
     <div class="absolute -bottom-48 -left-32 h-[520px] w-[520px] rounded-full bg-emerald-400/5 blur-[120px] animate-drift-slow"></div>
   </div>
@@ -78,8 +79,7 @@
         <!-- Photo -->
         <div class="relative shrink-0 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-center" data-reveal>
           <div class="absolute -inset-4 rounded-full bg-gradient-to-tr from-sage/30 via-transparent to-emerald-300/20 blur-2xl"></div>
-          <div class="relative h-32 w-32 overflow-hidden rounded-full border-2 border-line ring-4 ring-sage/10 sm:h-72 sm:w-72 lg:h-[300px] lg:w-[300px] xl:h-[340px] xl:w-[340px]">
-            <img src="./assets/images/profile.png" alt="Josseph Valverde" class="h-full w-full object-cover transition duration-700 hover:scale-105" />
+          <div class="relative h-32 w-32 overflow-hidden rounded-full border-2 border-line bg-card ring-4 ring-sage/10 sm:h-72 sm:w-72 lg:h-[300px] lg:w-[300px] xl:h-[340px] xl:w-[340px]">            <img src="./assets/images/profile.png" alt="Josseph Valverde" class="h-full w-full object-cover transition duration-700 hover:scale-105" />
           </div>
         </div>
 
